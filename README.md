@@ -4,16 +4,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/prama00z/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/prama00z/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 ## Greedy
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/prama00z/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 ## Math
 |  |
