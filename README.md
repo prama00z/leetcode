@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 ## Math
 |  |
@@ -26,4 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/prama00z/leetcode/tree/master/0191-number-of-1-bits) |
+## String
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
