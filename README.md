@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/prama00z/leetcode/tree/master/0191-number-of-1-bits) |
 ## String
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 | [0147-insertion-sort-list](https://github.com/prama00z/leetcode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -75,9 +77,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
 | [0147-insertion-sort-list](https://github.com/prama00z/leetcode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
+| [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/prama00z/leetcode/tree/master/0151-reverse-words-in-a-string) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
