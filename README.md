@@ -66,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/prama00z/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
