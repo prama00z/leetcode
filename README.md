@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/prama00z/leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prama00z/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/prama00z/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prama00z/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 ## Binary Tree
 |  |
 | ------- |
