@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/prama00z/leetcode/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/prama00z/leetcode/tree/master/0065-valid-number) |
 | [0087-scramble-string](https://github.com/prama00z/leetcode/tree/master/0087-scramble-string) |
 | [0151-reverse-words-in-a-string](https://github.com/prama00z/leetcode/tree/master/0151-reverse-words-in-a-string) |
 ## Recursion
