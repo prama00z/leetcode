@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
+| [0147-insertion-sort-list](https://github.com/prama00z/leetcode/tree/master/0147-insertion-sort-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
+| [0147-insertion-sort-list](https://github.com/prama00z/leetcode/tree/master/0147-insertion-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
