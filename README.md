@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/prama00z/leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prama00z/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 | [0147-insertion-sort-list](https://github.com/prama00z/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
 ## Quicksort
 |  |
 | ------- |
@@ -103,4 +105,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
