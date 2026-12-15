@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/prama00z/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -39,4 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
+## Sorting
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
