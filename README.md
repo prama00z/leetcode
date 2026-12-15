@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/prama00z/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
+| [0087-scramble-string](https://github.com/prama00z/leetcode/tree/master/0087-scramble-string) |
 | [0095-unique-binary-search-trees-ii](https://github.com/prama00z/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 ## Greedy
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
+| [0087-scramble-string](https://github.com/prama00z/leetcode/tree/master/0087-scramble-string) |
 ## Recursion
 |  |
 | ------- |
