@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/prama00z/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/prama00z/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/prama00z/leetcode/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -89,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/prama00z/leetcode/tree/master/0148-sort-list) |
+## Matrix
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
+## Simulation
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/prama00z/leetcode/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
