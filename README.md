@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/prama00z/leetcode/tree/master/0044-wildcard-matching) |
 | [0087-scramble-string](https://github.com/prama00z/leetcode/tree/master/0087-scramble-string) |
+| [0151-reverse-words-in-a-string](https://github.com/prama00z/leetcode/tree/master/0151-reverse-words-in-a-string) |
 ## Recursion
 |  |
 | ------- |
@@ -76,4 +77,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/prama00z/leetcode/tree/master/0061-rotate-list) |
+| [0151-reverse-words-in-a-string](https://github.com/prama00z/leetcode/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
