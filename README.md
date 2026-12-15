@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/prama00z/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0371-sum-of-two-integers](https://github.com/prama00z/leetcode/tree/master/0371-sum-of-two-integers) |
 ## Bit Manipulation
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/prama00z/leetcode/tree/master/0065-valid-number) |
 | [0087-scramble-string](https://github.com/prama00z/leetcode/tree/master/0087-scramble-string) |
 | [0151-reverse-words-in-a-string](https://github.com/prama00z/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0168-excel-sheet-column-title](https://github.com/prama00z/leetcode/tree/master/0168-excel-sheet-column-title) |
 ## Recursion
 |  |
 | ------- |
