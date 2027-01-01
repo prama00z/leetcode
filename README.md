@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/prama00z/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prama00z/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/prama00z/leetcode/tree/master/0278-first-bad-version) |
 ## Binary Tree
 |  |
 | ------- |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/prama00z/leetcode/tree/master/0164-maximum-gap) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prama00z/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
